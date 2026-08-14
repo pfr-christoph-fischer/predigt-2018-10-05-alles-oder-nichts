@@ -10,7 +10,7 @@ summary: "\"Alles Gute kommt von oben\" sagt man im Sprichwort. Aber was ist wir
 source: pfarrplaner
 source_id: "141@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Alles oder nichts\"."
-audio: audio.mp3
+audio: alles-oder-nichts.mp3
 audio_duration: "16:21"
 legacy_id: 141
 events:
